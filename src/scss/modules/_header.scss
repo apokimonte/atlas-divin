@@ -1,7 +1,13 @@
 .header {
   display: flex;
-  padding: 20px 80px;
+
   justify-content: space-between;
   align-items: center;
   align-self: stretch;
+
+  h1 {
+    color: var(--Text-secondary, #000);
+    font-family: "Caesar Dressing";
+    font-size: 40px;
+  }
 }

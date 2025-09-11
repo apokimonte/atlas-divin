@@ -7,7 +7,8 @@
 @import "modules/content";
 main {
   display: flex;
-  padding: 0 80px;
+  margin-left: 12px;
+  margin-right: 12px;
   flex-direction: column;
   align-items: flex-end;
   gap: 40px;

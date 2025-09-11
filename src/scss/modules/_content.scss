@@ -85,3 +85,105 @@
     text-underline-position: from-font;
   }
 }
+
+.content-second {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+  align-self: stretch;
+  h1 {
+    color: var(--Text-main, #515050);
+    font-family: "Bubbler One";
+    font-size: 24px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+  }
+
+  .content-second-menu {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
+    align-self: stretch;
+
+    .active {
+      width: 100%;
+      border: none;
+      background: none;
+      display: flex;
+      padding: 12px 8px;
+      align-items: center;
+      gap: 8px;
+      align-self: stretch;
+      border-radius: 8px;
+      background: var(--Blue, #279ef8);
+      justify-content: space-between;
+      margin-bottom: 20px;
+      p {
+        color: var(--Background, #fff);
+        font-family: "Caesar Dressing";
+        font-size: 20px;
+      }
+    }
+
+    .yellow {
+      width: 100%;
+      border: none;
+      background: none;
+      display: flex;
+      padding: 12px 8px;
+      align-items: center;
+      gap: 8px;
+      align-self: stretch;
+      border-radius: 8px;
+      background: var(--Yellow, #f8af27);
+      justify-content: space-between;
+      margin-bottom: 20px;
+      p {
+        color: var(--Background, #fff);
+        font-family: "Caesar Dressing";
+        font-size: 20px;
+      }
+    }
+    .green {
+      width: 100%;
+      border: none;
+      background: none;
+      display: flex;
+      padding: 12px 8px;
+      align-items: center;
+      gap: 8px;
+      align-self: stretch;
+      border-radius: 8px;
+      background: var(--Green, #12965d);
+      justify-content: space-between;
+      margin-bottom: 20px;
+      p {
+        color: var(--Background, #fff);
+        font-family: "Caesar Dressing";
+        font-size: 20px;
+      }
+    }
+    .red {
+      width: 100%;
+      border: none;
+      background: none;
+      display: flex;
+      padding: 12px 8px;
+      align-items: center;
+      gap: 8px;
+      align-self: stretch;
+      border-radius: 8px;
+      background: var(--Red, #f82727);
+      justify-content: space-between;
+      margin-bottom: 20px;
+      p {
+        color: var(--Background, #fff);
+        font-family: "Caesar Dressing";
+        font-size: 20px;
+      }
+    }
+  }
+}
