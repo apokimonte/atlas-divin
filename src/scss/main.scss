@@ -2,5 +2,24 @@
 @import "base";
 @import "layout";
 @import "bootstrap/scss/bootstrap-grid";
-@import "modules/_header";
+@import "modules/header";
 @import "modules/burger";
+@import "modules/content";
+main {
+  display: flex;
+  padding: 0 80px;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 40px;
+  align-self: stretch;
+}
+
+.main-title {
+  margin-top: 20px;
+  display: flex;
+
+  padding-bottom: 24px;
+  color: var(--Text-main, #515050);
+  font-family: "Caesar Dressing";
+  font-size: 40px;
+}
