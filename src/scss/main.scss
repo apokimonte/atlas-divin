@@ -6,22 +6,3 @@
 @import "modules/burger";
 @import "modules/content";
 @import "modules/footer";
-
-main {
-  display: flex;
-  flex-direction: column;
-  gap: 40px;
-  margin-left: 12px;
-  margin-right: 12px;
-  align-items: flex-start;
-}
-
-.main-title {
-  margin-top: 20px;
-  display: flex;
-
-  padding-bottom: 24px;
-  color: var(--Text-main, #515050);
-  font-family: "Caesar Dressing";
-  font-size: 40px;
-}

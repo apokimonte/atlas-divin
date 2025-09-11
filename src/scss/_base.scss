@@ -26,25 +26,50 @@ html[data-theme="dark"] {
   --color-text-main: #f7f6f6;
   --color-text-secondary: #ffffff;
 }
+main {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  margin-left: 12px;
+  margin-right: 12px;
+  align-items: flex-start;
+}
 
-.header {
+h1 {
+  margin-top: 20px;
+  display: flex;
+
+  padding-bottom: 24px;
+  color: var(--Text-main, #515050);
+  font-family: "Caesar Dressing";
+  font-size: 32;
+}
+header {
   display: flex;
   justify-content: space-between;
   padding: 12px 20px;
   background-color: var(--color-bg-component);
+  h1 {
+    color: var(--Text-secondary, #000);
+    font-family: "Caesar Dressing";
+    font-size: 40px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+  }
 }
 
-.header * {
+header * {
   color: var(--color-text-secondary);
 }
 
 @media (min-width: 768px) {
-  .header {
+  header {
     padding: 20px 80px;
   }
 }
 
-.header-switch-mode-btn {
+header-switch-mode-btn {
   color: var(--color-text-secondary);
   background: transparent;
 }
