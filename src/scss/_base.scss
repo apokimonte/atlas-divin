@@ -12,3 +12,60 @@ img,
 video {
   display: block;
 }
+body {
+  font-family: "Bubbler One";
+}
+html {
+  --color-bg-component: #bcbfc3;
+  --color-text-main: #515050;
+  --color-text-secondary: #000000;
+}
+
+html[data-theme="dark"] {
+  --color-bg-component: #696a6c;
+  --color-text-main: #f7f6f6;
+  --color-text-secondary: #ffffff;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  padding: 12px 20px;
+  background-color: var(--color-bg-component);
+}
+
+.header * {
+  color: var(--color-text-secondary);
+}
+
+@media (min-width: 768px) {
+  .header {
+    padding: 20px 80px;
+  }
+}
+
+.header-switch-mode-btn {
+  color: var(--color-text-secondary);
+  background: transparent;
+}
+
+html[data-theme="light"] #light-mode-btn {
+  display: none;
+}
+
+html[data-theme="dark"] #dark-mode-btn {
+  display: none;
+}
+
+.burger {
+  display: none; /* par défaut, le burger n'est pas affiché */
+}
+
+@media (max-width: 600px) {
+  .menu-second {
+    display: none; /* par défaut, le menu n'est pas affiché */
+  }
+  .burger {
+    display: block;
+  }
+}

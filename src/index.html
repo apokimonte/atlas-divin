@@ -1,14 +1,176 @@
 <!DOCTYPE html>
-<html>
+<html data-theme="light" lang="fr">
   <head>
     <meta charset="utf-8" />
     <title>eikon parcel starter</title>
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="stylesheet" href="scss/main.scss" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bubbler+One&family=Caesar+Dressing&display=swap"
+      rel="stylesheet"
+    />
   </head>
   <body>
-    <h1>Hello world</h1>
+    <header class="header">
+      <h1>ATLAS DIVIN</h1>
+      <nav>
+        <div class="burger">
+          <img src="img/socials/icon/tabler-icons/align-justified.png" alt="" />
+        </div>
 
+        <div class="menu">
+          <ul>
+            <li><a href="#Mes favoris">Mes favoris</a></li>
+            <li><a href="#Dieu du jour">Dieu du jour</a></li>
+            <li><a href="#Dieux populaires">Dieux populaires</a></li>
+          </ul>
+          <button
+            type="button"
+            id="dark-mode-btn"
+            class="header-switch-mode-btn"
+          >
+            <img src="img/buttons/Toggle Mode Button.png" alt="" />
+          </button>
+          <button
+            type="button"
+            id="light-mode-btn"
+            class="header-switch-mode-btn"
+          >
+            <img src="img/buttons/off Mode Button.png" alt="" />
+          </button>
+        </div>
+        <ul class="menu-second">
+          <li><a href="#Mes favoris">Mes favoris</a></li>
+          <li><a href="#Dieu du jour">Dieu du jour</a></li>
+          <li><a href="#Dieux populaires">Dieux populaires</a></li>
+          <button
+            type="button"
+            id="dark-mode-btn"
+            class="header-switch-mode-btn"
+          >
+            <img src="img/buttons/Toggle Mode Button.png" alt="" />
+          </button>
+          <button
+            type="button"
+            id="light-mode-btn"
+            class="header-switch-mode-btn"
+          >
+            <img src="img/buttons/off Mode Button.png" alt="" />
+          </button>
+        </ul>
+      </nav>
+    </header>
+    <main>
+      <div class="col-12 col-lg-9 offset-lg-3 main-title">
+        Voir les dieux des panthéons
+      </div>
+      <div class="content">
+        <div class="col-12 col-lg-9 offset-lg-3 content-first">
+          <h3>Dieu du jour</h3>
+          <h2>bacchus</h2>
+          <h4>Dieu romain du vin</h4>
+          <div class="content-first-text">
+            <h5>
+              Egalement Dieu de l'ivresse, des débordements, de la nature et des
+              festivités.
+            </h5>
+            <p>
+              Egalement Dieu de l'ivresse, des débordements, de la nature et des
+              festivités. Bacchus est un dieu romain correspondant
+              à Dionysos dans la mythologie grecque. Les Romains utilisaient
+              Bacchus comme un autre nom de Liber Pater, un dieu latin de la
+              fécondité.
+            </p>
+          </div>
+          <div class="content-first-about">
+            <a href="#En savoir plus">En savoir plus</a
+            ><img
+              src="img/socials/icon/tabler-icons/arrow-narrow-right-black.png"
+              alt="flèche droite"
+            />
+          </div>
+        </div>
+        <div class="content-second">
+          <h1>Panthéons populaires</h1>
+          <div class="content-second-menu">
+            <div class="col-12 col-lg-3 content-second-menu-button">
+              <button class="active">
+                <p>Panthéon Grec</p>
+                <img
+                  src="img/socials/icon/tabler-icons/arrow-narrow-right.png"
+                  alt="flèche droite"
+                />
+              </button>
+              <button>
+                <p>Panthéon égyptien</p>
+                <img
+                  src="img/socials/icon/tabler-icons/arrow-narrow-right.png"
+                  alt="flèche droite"
+                />
+              </button>
+              <button>
+                <p>Panthéon nordique</p>
+                <img
+                  src="img/socials/icon/tabler-icons/arrow-narrow-right.png"
+                  alt="flèche droite"
+                />
+              </button>
+              <button>
+                <p>Panthéon nordique</p>
+                <img
+                  src="img/socials/icon/tabler-icons/arrow-narrow-right.png"
+                  alt="flèche droite"
+                />
+              </button>
+            </div>
+          </div>
+        </div>
+        <div class="content-third">
+          <div class="content-third-liste">
+            <div class="card-blue">
+              <img src="img/images/Frame 1.png" alt="" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+    <footer>
+      <div class="footer-nav">
+        <div class="footer-navbar">
+          <a href="#Mes favoris">Mes favoris</a
+          ><a href="#Dieu du jour">Dieu du jour</a
+          ><a href="#Dieux populaires">Dieux populaires</a
+          ><a href="#Politique de confidentialité"
+            >Politique de confidentialité</a
+          >
+        </div>
+        <div class="footer-socials">
+          <a href="https://www.youtube.com" target="_blank"
+            ><img
+              src="img/socials/icon/jam-icons/outline & logos/youtube.png"
+              alt="youtube"
+            />
+          </a>
+          <a href="https://www.facebook.com" target="_blank"
+            ><img
+              src="img/socials/icon/jam-icons/outline & logos/facebook.png"
+              alt="facebook"
+            />
+          </a>
+          <a href="https://www.instagram.com" target="_blank"
+            ><img
+              src="img/socials/icon/jam-icons/outline & logos/instagram.png"
+              alt="Instagram"
+            />
+          </a>
+        </div>
+      </div>
+      <div class="footer-rights">
+        <p>Atlas Divin @ 2025. Tous droits réservés</p>
+      </div>
+    </footer>
     <script src="js/main.js" type="module"></script>
   </body>
 </html>
