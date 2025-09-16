@@ -4,6 +4,12 @@
   padding: 0;
 }
 
+$blue: #279ef8;
+$yellow: #f8af27;
+$green: #12965d;
+$red: #f82727;
+$white: #fff;
+
 a {
   color: inherit;
 }
@@ -46,9 +52,11 @@ h1 {
 }
 header {
   display: flex;
+  height: 89px;
+  padding: 20px 12px;
   justify-content: space-between;
-  padding: 12px 20px;
-  background-color: var(--color-bg-component);
+  align-items: center;
+  background: var(--Background-components, #bcbfc3);
   h1 {
     color: var(--Text-secondary, #000);
     font-family: "Caesar Dressing";
