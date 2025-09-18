@@ -1,0 +1,211 @@
+.card {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 100%; /* laisse Bootstrap décider */
+}
+
+.card-blue-athena {
+  border-radius: 8px;
+  border: 2px solid var(--Blue, #279ef8);
+  background: var(--Background, #fff);
+  position: relative;
+}
+
+.card-frame {
+  position: relative;
+  position: relative;
+  overflow: hidden;
+}
+
+.card-frame img {
+  display: block;
+  height: 216px;
+  width: 100%;
+  border-radius: 8px;
+  object-fit: cover;
+}
+
+.card-save {
+  width: 24px;
+  height: 24px;
+  position: absolute;
+  right: 12px;
+  top: 12px;
+}
+
+.card-title {
+  display: flex;
+
+  h1 {
+    color: var(--Blue, #279ef8);
+    font-family: "Caesar Dressing";
+    font-size: 20px;
+    font-weight: 400;
+    left: 0;
+    bottom: 0;
+    padding: 8px 12px;
+    background: var(--Background, #fff);
+    position: absolute;
+  }
+}
+
+.card-desc {
+  display: flex;
+  padding: 12px;
+  flex-direction: column;
+  gap: 10px;
+
+  .card-desc-title {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    justify-content: space-between;
+
+    h2 {
+      color: var(--Text-main, #515050);
+      font-family: "Bubbler One";
+      font-size: 20px;
+      font-weight: 400;
+    }
+    svg {
+      width: 16px;
+      height: 14px;
+    }
+  }
+
+  .card-desc-subtitle {
+    color: var(--Text-main, #515050);
+    font-family: "Bubbler One";
+    font-size: 16px;
+    font-weight: 400;
+  }
+}
+
+.card-red-mars {
+  border-radius: 8px;
+  border: 2px solid var(--Red, #f82727);
+  background: var(--Background, #fff);
+  position: relative;
+
+  .card-frame {
+    position: relative;
+
+    img {
+      display: block;
+      height: 216px;
+      width: 100%;
+    }
+
+    .card-save {
+      width: 24px;
+      height: 24px;
+      position: absolute;
+      right: 12px;
+      top: 12px;
+
+      path {
+        fill: #f82727; // Rouge
+        stroke: #f82727; // Rouge
+      }
+    }
+
+    .card-title {
+      display: flex;
+      position: absolute;
+      left: 0;
+      bottom: 0;
+      padding: 8px 12px;
+      background: var(--Background, #fff);
+
+      h1 {
+        color: var(--Red, #f82727);
+        font-family: "Caesar Dressing";
+        font-size: 20px;
+        font-weight: 400;
+      }
+    }
+  }
+
+  .card-desc {
+    display: flex;
+    padding: 12px;
+    flex-direction: column;
+    gap: 10px;
+
+    .card-desc-title {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      justify-content: space-between;
+
+      h2 {
+        color: var(--Text-main, #515050);
+        font-family: "Bubbler One";
+        font-size: 20px;
+        font-weight: 400;
+      }
+
+      svg {
+        width: 14px;
+        height: 21px;
+        path {
+          stroke: #f82727;
+        }
+      }
+    }
+
+    .card-desc-subtitle {
+      color: var(--Text-main, #515050);
+      font-family: "Bubbler One";
+      font-size: 16px;
+      font-weight: 400;
+    }
+  }
+}
+
+.card-yellow-ra {
+  border-radius: 8px;
+  border: 2px solid var(--Yellow, #f8af27);
+  background: var(--Background, #fff);
+  position: relative;
+
+  .card-frame img {
+    border-radius: 8px; // pour que l'image se cadre bien
+  }
+
+  .card-title h1 {
+    color: var(--Yellow, #f8af27);
+  }
+
+  .card-save path {
+    fill: #f8af27;
+  }
+
+  .card-desc-title svg path,
+  .card-desc-title svg {
+    stroke: #f8af27;
+  }
+}
+
+.card-green-freya {
+  border-radius: 8px; // Ajouté pour la carte
+  border: 2px solid #12965d;
+  background: var(--Background, #fff);
+  position: relative;
+
+  .card-frame .card-save path {
+    fill: #12965d;
+    stroke: #12965d;
+  }
+
+  .card-title h1 {
+    color: #12965d;
+  }
+
+  .card-desc-title svg path {
+    fill: #12965d;
+    stroke: #12965d;
+  }
+}

@@ -1,69 +1,53 @@
 .content {
   display: flex;
   flex-direction: column;
-  align-items: flex-start;
   gap: 40px;
-  align-self: stretch;
 }
 
 .content-first {
   display: flex;
   padding: 12px 16px;
   flex-direction: column;
-  align-items: flex-start;
   gap: 24px;
-  align-self: stretch;
   border-radius: 8px;
   border: 2px solid var(--Text-main, #515050);
+
   h3 {
     color: var(--Text-main, #515050);
     font-family: "Caesar Dressing";
     font-size: 16px;
-    font-style: normal;
     font-weight: 400;
-    line-height: normal;
   }
   h2 {
     color: var(--Text-main, #515050);
     font-family: "Caesar Dressing";
     font-size: 24px;
-    font-style: normal;
     font-weight: 400;
-    line-height: normal;
   }
   h4 {
     color: var(--Text-main, #515050);
     font-family: "Bubbler One";
     font-size: 20px;
-    font-style: normal;
     font-weight: 400;
-    line-height: normal;
   }
 }
 
 .content-first-text {
   display: flex;
   flex-direction: column;
-  align-items: flex-start;
   gap: 8px;
-  align-self: stretch;
+
   h5 {
-    align-self: stretch;
     color: var(--Text-main, #515050);
     font-family: "Bubbler One";
     font-size: 20px;
-    font-style: normal;
     font-weight: 400;
-    line-height: normal;
   }
   p {
-    align-self: stretch;
     color: var(--Text-main, #515050);
     font-family: "Bubbler One";
     font-size: 20px;
-    font-style: normal;
     font-weight: 400;
-    line-height: normal;
   }
 }
 
@@ -72,118 +56,92 @@
   justify-content: space-between;
   align-items: center;
   gap: 8px;
-  align-self: stretch;
+
   a {
     color: var(--Text-main, #515050);
     font-family: "Bubbler One";
     font-size: 20px;
     text-decoration-line: underline;
-    text-decoration-style: solid;
-    text-decoration-skip-ink: auto;
-    text-decoration-thickness: auto;
-    text-underline-offset: 17.5%; /* 3.5px */
-    text-underline-position: from-font;
+    text-underline-offset: 3.5px;
   }
 }
 
 .content-second {
   display: flex;
   flex-direction: column;
-  align-items: flex-start;
   gap: 12px;
-  align-self: stretch;
+
   h1 {
     color: var(--Text-main, #515050);
     font-family: "Bubbler One";
     font-size: 24px;
-    font-style: normal;
     font-weight: 400;
-    line-height: normal;
   }
 
   .content-second-menu {
     display: flex;
     flex-direction: column;
-    align-items: flex-start;
     gap: 20px;
-    align-self: stretch;
+    width: 100%;
 
-    .active {
-      width: 100%;
-      border: none;
-      background: none;
-      display: flex;
-      padding: 12px 8px;
-      align-items: center;
-      gap: 8px;
-      align-self: stretch;
-      border-radius: 8px;
-      background: var(--Blue, #279ef8);
-      justify-content: space-between;
-      margin-bottom: 20px;
-      p {
-        color: var(--Background, #fff);
-        font-family: "Caesar Dressing";
-        font-size: 20px;
-      }
-    }
-
-    .yellow {
-      width: 100%;
-      border: none;
-      background: none;
-      display: flex;
-      padding: 12px 8px;
-      align-items: center;
-      gap: 8px;
-      align-self: stretch;
-      border-radius: 8px;
-      background: var(--Yellow, #f8af27);
-      justify-content: space-between;
-      margin-bottom: 20px;
-      p {
-        color: var(--Background, #fff);
-        font-family: "Caesar Dressing";
-        font-size: 20px;
-      }
-    }
-    .green {
-      width: 100%;
-      border: none;
-      background: none;
-      display: flex;
-      padding: 12px 8px;
-      align-items: center;
-      gap: 8px;
-      align-self: stretch;
-      border-radius: 8px;
-      background: var(--Green, #12965d);
-      justify-content: space-between;
-      margin-bottom: 20px;
-      p {
-        color: var(--Background, #fff);
-        font-family: "Caesar Dressing";
-        font-size: 20px;
-      }
-    }
+    .active,
+    .yellow,
+    .green,
     .red {
       width: 100%;
       border: none;
-      background: none;
       display: flex;
       padding: 12px 8px;
       align-items: center;
       gap: 8px;
-      align-self: stretch;
       border-radius: 8px;
-      background: var(--Red, #f82727);
       justify-content: space-between;
       margin-bottom: 20px;
+
       p {
         color: var(--Background, #fff);
         font-family: "Caesar Dressing";
         font-size: 20px;
       }
     }
+
+    .active {
+      background: var(--Blue, #279ef8);
+    }
+    .yellow {
+      background: var(--Yellow, #f8af27);
+    }
+    .green {
+      background: var(--Green, #12965d);
+    }
+    .red {
+      background: var(--Red, #f82727);
+    }
+  }
+}
+
+.content-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+}
+
+.content-third-liste {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px; /* espace entre les cartes */
+  justify-content: center;
+}
+
+.content-third-liste > div {
+  flex: 1 1 calc(50% - 20px); /* mobile : 2 cartes par ligne */
+  max-width: calc(50% - 20px);
+}
+
+/* Desktop : 3 cartes par ligne */
+@media (min-width: 992px) {
+  .content-third-liste > div {
+    flex: 1 1 calc(33.333% - 20px);
+    max-width: calc(33.333% - 20px);
   }
 }

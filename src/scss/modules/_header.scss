@@ -11,3 +11,21 @@ header {
     font-size: 40px;
   }
 }
+nav ul {
+  list-style: none; // supprime les puces
+  margin: 0; // supprime les marges par défaut
+  padding: 0; // supprime le padding par défaut
+  display: flex; // pour mettre les li côte à côte en desktop
+  gap: 16px; // espace entre les liens
+}
+
+nav ul li {
+  margin: 0; // pas de marge supplémentaire
+}
+
+nav ul li a {
+  text-decoration: none; // supprime le soulignement
+  color: var(--Text-secondary, #000);
+  font-family: "Bubbler One";
+  font-size: 18px;
+}
