@@ -251,3 +251,133 @@
     stroke: #f82727;
   }
 }
+
+.card-blue-artemis {
+  border-radius: 8px; // garde l'arrondi
+  background: var(--Background, #fff);
+  border: 2px solid var(--Blue, #279ef8);
+  position: relative;
+
+  .card-frame .card-save path {
+    fill: #279ef8;
+    stroke: #279ef8;
+  }
+
+  .card-title h1 {
+    color: #279ef8;
+  }
+
+  .card-desc-title svg path {
+    fill: #279ef8;
+    stroke: #279ef8;
+  }
+}
+
+.card-yellow-anubis {
+  border-radius: 8px; // arrondi de la carte
+  border: 2px solid #f8af27; // bordure jaune
+  background: var(--Background, #fff);
+  position: relative;
+
+  .card-frame .card-save path {
+    fill: #f8af27;
+    stroke: #f8af27;
+  }
+
+  .card-title h1 {
+    color: #f8af27;
+  }
+
+  .card-desc-title svg path,
+  .card-desc-title svg {
+    fill: #f8af27;
+    stroke: #f8af27;
+  }
+}
+
+.card-blue-zeus {
+  border-radius: 8px; // arrondi de la carte
+  border: 2px solid #279ef8; // bordure bleue
+  background: var(--Background, #fff);
+  position: relative;
+
+  .card-frame .card-save path {
+    fill: #279ef8;
+    stroke: #279ef8;
+  }
+
+  .card-title h1 {
+    color: #279ef8;
+  }
+
+  .card-desc-title svg path,
+  .card-desc-title svg {
+    fill: #279ef8;
+    stroke: #279ef8;
+  }
+}
+
+.card-red-lucifer {
+  border-radius: 8px; // arrondi de la carte
+  border: 2px solid #f82727; // bordure rouge
+  background: var(--Background, #fff);
+  position: relative;
+
+  .card-frame .card-save path {
+    fill: #f82727;
+    stroke: #f82727;
+  }
+
+  .card-title h1 {
+    color: #f82727;
+  }
+
+  .card-desc-title svg path,
+  .card-desc-title svg {
+    fill: #f82727;
+    stroke: #f82727;
+  }
+}
+.card-green-hel {
+  border-radius: 8px; // arrondi de la carte
+  border: 2px solid #12965d; // bordure verte
+  background: var(--Background, #fff);
+  position: relative;
+
+  .card-frame .card-save path {
+    fill: #12965d;
+    stroke: #12965d;
+  }
+
+  .card-title h1 {
+    color: #12965d;
+  }
+
+  .card-desc-title svg path,
+  .card-desc-title svg {
+    fill: #12965d;
+    stroke: #12965d;
+  }
+}
+
+.card-yellow-isis {
+  border-radius: 8px; // arrondi de la carte
+  border: 2px solid #f8af27; // bordure jaune
+  background: var(--Background, #fff);
+  position: relative;
+
+  .card-frame .card-save path {
+    fill: #f8af27;
+    stroke: #f8af27;
+  }
+
+  .card-title h1 {
+    color: #f8af27;
+  }
+
+  .card-desc-title svg path,
+  .card-desc-title svg {
+    fill: #f8af27;
+    stroke: #f8af27;
+  }
+}

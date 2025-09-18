@@ -25,3 +25,20 @@ if (burger && menu) {
     menu.classList.toggle("is-active");
   });
 }
+
+// Sélection des boutons
+const darkBtn = document.getElementById("dark-mode-btn");
+const lightBtn = document.getElementById("light-mode-btn");
+
+// Sélection de l'élément HTML
+const html = document.documentElement; // <html> élément
+
+// Fonction pour activer le mode sombre
+darkBtn.addEventListener("click", () => {
+  html.setAttribute("data-theme", "dark");
+});
+
+// Fonction pour activer le mode clair
+lightBtn.addEventListener("click", () => {
+  html.setAttribute("data-theme", "light");
+});
