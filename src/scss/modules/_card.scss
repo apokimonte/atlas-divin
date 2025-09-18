@@ -209,3 +209,45 @@
     stroke: #12965d;
   }
 }
+
+.card-green-loki {
+  border-radius: 8px; // Comme pour Freya
+  border: 2px solid #12965d;
+  background: var(--Background, #fff);
+  position: relative;
+
+  .card-frame .card-save path {
+    fill: #12965d;
+    stroke: #12965d;
+  }
+
+  .card-title h1 {
+    color: #12965d;
+  }
+
+  .card-desc-title svg path {
+    fill: #12965d;
+    stroke: #12965d;
+  }
+}
+
+.card-red-fortuna {
+  border-radius: 8px; // Même radius que les autres cartes
+  border: 2px solid var(--Red, #f82727);
+  background: var(--Background, #fff);
+  position: relative;
+
+  .card-frame .card-save path {
+    fill: #f82727;
+    stroke: #f82727;
+  }
+
+  .card-title h1 {
+    color: #f82727;
+  }
+
+  .card-desc-title svg path {
+    fill: #f82727;
+    stroke: #f82727;
+  }
+}
