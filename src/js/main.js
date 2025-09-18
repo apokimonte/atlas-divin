@@ -1,20 +1,25 @@
-// Sélection des boutons de changement de thème
-const toggleDarkModeBtn = document.querySelector("#dark-mode-btn");
-const toggleLightModeBtn = document.querySelector("#light-mode-btn");
+const themeToggleBtn = document.querySelector("#theme-toggle-btn");
+const themeToggleImg = document.querySelector("#theme-toggle-img");
 
-// Clic sur "Dark mode" → passage au thème sombre
-if (toggleDarkModeBtn) {
-  toggleDarkModeBtn.addEventListener("click", () => {
-    document.documentElement.setAttribute("data-theme", "dark");
-  });
-}
+// Définir l'état initial selon le thème actuel
+let currentTheme =
+  document.documentElement.getAttribute("data-theme") || "light";
+themeToggleImg.src =
+  currentTheme === "dark"
+    ? "img/buttons/off Mode Button.png" // image soleil pour dark
+    : "img/buttons/Toggle Mode Button.png"; // image lune pour light
 
-// Clic sur "Light mode" → passage au thème clair
-if (toggleLightModeBtn) {
-  toggleLightModeBtn.addEventListener("click", () => {
+themeToggleBtn.addEventListener("click", () => {
+  currentTheme = document.documentElement.getAttribute("data-theme");
+
+  if (currentTheme === "dark") {
     document.documentElement.setAttribute("data-theme", "light");
-  });
-}
+    themeToggleImg.src = "img/buttons/Toggle Mode Button.png"; // icône lune
+  } else {
+    document.documentElement.setAttribute("data-theme", "dark");
+    themeToggleImg.src = "img/buttons/off Mode Button.png"; // icône soleil
+  }
+});
 
 // Burger menu
 const burger = document.querySelector(".burger");

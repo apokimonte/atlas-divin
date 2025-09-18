@@ -4,12 +4,6 @@
   padding: 0;
 }
 
-$blue: #279ef8;
-$yellow: #f8af27;
-$green: #12965d;
-$red: #f82727;
-$white: #fff;
-
 a {
   color: inherit;
 }
@@ -28,13 +22,22 @@ html {
   --color-bg-component: #bcbfc3;
   --color-text-main: #515050;
   --color-text-secondary: #000000;
+  --Blue: #279ef8;
+  --Yellow: #f8af27;
+  --Green: #12965d;
+  --Red: #f82727;
 }
 
 html[data-theme="dark"] {
   --color-bg-component: #696a6c;
   --color-text-main: #f7f6f6;
   --color-text-secondary: #ffffff;
+  --Blue: #a3d7ff;
+  --Yellow: #f7f43e;
+  --Green: #76e5b5;
+  --Red: #f8a7a7;
 }
+
 main {
   display: flex;
   flex-direction: column;
