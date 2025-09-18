@@ -6,8 +6,8 @@ let currentTheme =
   document.documentElement.getAttribute("data-theme") || "light";
 themeToggleImg.src =
   currentTheme === "dark"
-    ? "img/buttons/off Mode Button.png" // image soleil pour dark
-    : "img/buttons/Toggle Mode Button.png"; // image lune pour light
+    ? "img/buttons/light.png" // image soleil pour dark
+    : "img/buttons/dark.png"; // image lune pour light
 
 themeToggleBtn.addEventListener("click", () => {
   currentTheme = document.documentElement.getAttribute("data-theme");
